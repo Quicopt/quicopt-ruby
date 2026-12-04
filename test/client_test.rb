@@ -631,7 +631,7 @@ class ClientTest < Minitest::Test
   # ── construction ──────────────────────────────────────────────────────────
 
   def test_the_default_base_url_is_the_quicopt_service
-    assert_equal "https://quicoptapi.pgi.fz-juelich.de", Quicopt::DEFAULT_BASE_URL
+    assert_equal "https://api.quicopt.com", Quicopt::DEFAULT_BASE_URL
     assert_equal Quicopt::DEFAULT_BASE_URL, Quicopt::Client.new.base_url
   end
 

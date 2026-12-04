@@ -37,7 +37,7 @@ require "zlib"
 module Quicopt
   # The Quicopt service a +Client+ targets when no +base_url+ is given. The
   # Python, Julia and R clients default to the same address.
-  DEFAULT_BASE_URL = "https://quicoptapi.pgi.fz-juelich.de"
+  DEFAULT_BASE_URL = "https://api.quicopt.com"
 
   # The modelling library a model was written in, sent as the +source_language+
   # call tag. It names the *library*, not the programming language — the service
